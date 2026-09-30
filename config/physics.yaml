@@ -1,0 +1,18 @@
+# Event-driven physics: sliding, rolling and stopped balls; ball-ball and ball-cushion
+# collisions; pockets. No spin and no airborne balls.
+physics:
+  gravity: 9.81
+  sliding_friction: 0.2
+  rolling_friction: 0.01
+  max_cue_speed: 10.0     # m/s at full intensity
+
+  # Cue speed = max_cue_speed * intensity ** cue_speed_exponent.
+  cue_speed_exponent: 2.0
+  stop_threshold: 0.001   # m/s
+
+  # Guaranteed termination of a shot: simulated time and number of events.
+  shot_time_limit: 60.0     # s
+  max_events_per_shot: 10000
+
+  precision: float64
+  fastmath: true   # must be the same in both engines

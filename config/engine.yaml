@@ -1,0 +1,3 @@
+# Which physics engine runs. Both implement the same contract and agree event by event.
+engine:
+  kind: reference   # reference | optimized

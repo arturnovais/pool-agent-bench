@@ -1,0 +1,4 @@
+execution:
+  seed: 0
+  batch_size: 1   # number of tables simulated together; 1 is valid
+  processes: 1

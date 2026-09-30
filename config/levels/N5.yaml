@@ -1,0 +1,4 @@
+# N5: eight-ball rules, two balls per group, real pocket radius.
+base: [levels/_common]
+match: {ruleset: eight_ball}
+balls: {per_group: 2}

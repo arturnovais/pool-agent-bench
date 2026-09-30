@@ -1,0 +1,5 @@
+# N3: one own and one opponent ball, real pocket radius.
+base: [levels/_common]
+match: {ruleset: practice}
+balls: {per_group: 1, opponent: 1}
+table: {pocket_radius: 0.06}

@@ -1,0 +1,546 @@
+{
+ "level": "N5",
+ "games_per_pair": 1024,
+ "tables": 777000000,
+ "references": {
+  "expert vs expert": {
+   "games": 1024,
+   "wins_first": 502,
+   "wins_second": 522,
+   "draws": 0,
+   "win_rate_first": 0.490234375,
+   "wins_of_the_breaker": 0.6728515625,
+   "pocketing_first": 0.6056612981942411,
+   "pocketing_second": 0.61794500723589,
+   "fouls_first": 0.16154221571498292,
+   "fouls_second": 0.15340086830680175,
+   "endings": {
+    "second shoots, second wins: ball 1 fell while unlocked": 467,
+    "first shoots, first wins: ball 1 fell while unlocked": 461,
+    "first shoots, second wins: foul when the opponent had only ball 1 left": 20,
+    "first shoots, second wins: ball 1 fell while locked": 19,
+    "second shoots, first wins: ball 1 fell while locked": 16,
+    "second shoots, first wins: foul when the opponent had only ball 1 left": 16,
+    "first shoots, second wins: foul with no opponent numbered ball left to remove": 16,
+    "second shoots, first wins: foul with no opponent numbered ball left to remove": 9
+   }
+  },
+  "expert vs straight hit": {
+   "games": 1024,
+   "wins_first": 880,
+   "wins_second": 144,
+   "draws": 0,
+   "win_rate_first": 0.859375,
+   "wins_of_the_breaker": 0.53125,
+   "pocketing_first": 0.5771180304127443,
+   "pocketing_second": 0.37894736842105264,
+   "fouls_first": 0.17089065894279507,
+   "fouls_second": 0.2458204334365325,
+   "endings": {
+    "first shoots, first wins: ball 1 fell while unlocked": 694,
+    "second shoots, first wins: ball 1 fell while locked": 138,
+    "second shoots, second wins: ball 1 fell while unlocked": 83,
+    "second shoots, first wins: foul when the opponent had only ball 1 left": 40,
+    "first shoots, second wins: foul with no opponent numbered ball left to remove": 27,
+    "first shoots, second wins: ball 1 fell while locked": 21,
+    "first shoots, second wins: foul when the opponent had only ball 1 left": 13,
+    "second shoots, first wins: foul with no opponent numbered ball left to remove": 8
+   }
+  },
+  "straight hit vs expert": {
+   "games": 1024,
+   "wins_first": 163,
+   "wins_second": 861,
+   "draws": 0,
+   "win_rate_first": 0.1591796875,
+   "wins_of_the_breaker": 0.5458984375,
+   "pocketing_first": 0.38198757763975155,
+   "pocketing_second": 0.5758783049619703,
+   "fouls_first": 0.24906832298136647,
+   "fouls_second": 0.15718942412169504,
+   "endings": {
+    "second shoots, second wins: ball 1 fell while unlocked": 700,
+    "first shoots, second wins: ball 1 fell while locked": 122,
+    "first shoots, first wins: ball 1 fell while unlocked": 103,
+    "first shoots, second wins: foul when the opponent had only ball 1 left": 31,
+    "second shoots, first wins: foul with no opponent numbered ball left to remove": 22,
+    "second shoots, first wins: ball 1 fell while locked": 21,
+    "second shoots, first wins: foul when the opponent had only ball 1 left": 17,
+    "first shoots, second wins: foul with no opponent numbered ball left to remove": 8
+   }
+  },
+  "straight hit vs straight hit": {
+   "games": 1024,
+   "wins_first": 479,
+   "wins_second": 545,
+   "draws": 0,
+   "win_rate_first": 0.4677734375,
+   "wins_of_the_breaker": 0.490234375,
+   "pocketing_first": 0.35185185185185186,
+   "pocketing_second": 0.3345084214649432,
+   "fouls_first": 0.27314814814814814,
+   "fouls_second": 0.25303564433999215,
+   "endings": {
+    "second shoots, second wins: ball 1 fell while unlocked": 270,
+    "first shoots, first wins: ball 1 fell while unlocked": 239,
+    "first shoots, second wins: ball 1 fell while locked": 191,
+    "second shoots, first wins: ball 1 fell while locked": 178,
+    "first shoots, second wins: foul when the opponent had only ball 1 left": 65,
+    "second shoots, first wins: foul when the opponent had only ball 1 left": 52,
+    "first shoots, second wins: foul with no opponent numbered ball left to remove": 19,
+    "second shoots, first wins: foul with no opponent numbered ball left to remove": 10
+   }
+  }
+ },
+ "human_reference": {
+  "human reference vs straight hit": {
+   "games": 1024,
+   "wins_first": 611,
+   "wins_second": 413,
+   "draws": 0,
+   "win_rate_first": 0.5966796875,
+   "wins_of_the_breaker": 0.5078125,
+   "pocketing_first": 0.4441568047337278,
+   "pocketing_second": 0.3607390300230947,
+   "fouls_first": 0.26627218934911245,
+   "fouls_second": 0.22771362586605082,
+   "endings": {
+    "first shoots, first wins: ball 1 fell while unlocked": 360,
+    "first shoots, second wins: ball 1 fell while locked": 198,
+    "second shoots, first wins: ball 1 fell while locked": 170,
+    "second shoots, second wins: ball 1 fell while unlocked": 150,
+    "second shoots, first wins: foul when the opponent had only ball 1 left": 71,
+    "first shoots, second wins: foul when the opponent had only ball 1 left": 47,
+    "first shoots, second wins: foul with no opponent numbered ball left to remove": 18,
+    "second shoots, first wins: foul with no opponent numbered ball left to remove": 10
+   }
+  },
+  "human reference vs expert": {
+   "games": 1024,
+   "wins_first": 273,
+   "wins_second": 751,
+   "draws": 0,
+   "win_rate_first": 0.2666015625,
+   "wins_of_the_breaker": 0.57421875,
+   "pocketing_first": 0.488,
+   "pocketing_second": 0.612510495382032,
+   "fouls_first": 0.26457142857142857,
+   "fouls_second": 0.17170445004198154,
+   "endings": {
+    "second shoots, second wins: ball 1 fell while unlocked": 547,
+    "first shoots, first wins: ball 1 fell while unlocked": 189,
+    "first shoots, second wins: ball 1 fell while locked": 151,
+    "first shoots, second wins: foul when the opponent had only ball 1 left": 44,
+    "second shoots, first wins: foul when the opponent had only ball 1 left": 41,
+    "second shoots, first wins: foul with no opponent numbered ball left to remove": 27,
+    "second shoots, first wins: ball 1 fell while locked": 16,
+    "first shoots, second wins: foul with no opponent numbered ball left to remove": 9
+   }
+  }
+ },
+ "human_process_trained_for_games": {
+  "final policy trained for games vs straight hit": {
+   "games": 1024,
+   "wins_first": 620,
+   "wins_second": 404,
+   "draws": 0,
+   "win_rate_first": 0.60546875,
+   "wins_of_the_breaker": 0.4873046875,
+   "pocketing_first": 0.3422080227192048,
+   "pocketing_second": 0.37284558564896236,
+   "fouls_first": 0.21157259495917644,
+   "fouls_second": 0.23883221948645797,
+   "endings": {
+    "first shoots, first wins: ball 1 fell while unlocked": 274,
+    "second shoots, second wins: ball 1 fell while unlocked": 244,
+    "second shoots, first wins: ball 1 fell while locked": 218,
+    "second shoots, first wins: foul when the opponent had only ball 1 left": 107,
+    "first shoots, second wins: ball 1 fell while locked": 97,
+    "first shoots, second wins: foul when the opponent had only ball 1 left": 62,
+    "second shoots, first wins: foul with no opponent numbered ball left to remove": 21,
+    "first shoots, second wins: foul with no opponent numbered ball left to remove": 1
+   }
+  },
+  "final policy trained for games vs expert": {
+   "games": 1024,
+   "wins_first": 208,
+   "wins_second": 816,
+   "draws": 0,
+   "win_rate_first": 0.203125,
+   "wins_of_the_breaker": 0.568359375,
+   "pocketing_first": 0.3853056646102075,
+   "pocketing_second": 0.5944894651539708,
+   "fouls_first": 0.19237240605720696,
+   "fouls_second": 0.16045380875202594,
+   "endings": {
+    "second shoots, second wins: ball 1 fell while unlocked": 722,
+    "first shoots, first wins: ball 1 fell while unlocked": 129,
+    "first shoots, second wins: ball 1 fell while locked": 54,
+    "first shoots, second wins: foul when the opponent had only ball 1 left": 40,
+    "second shoots, first wins: foul with no opponent numbered ball left to remove": 29,
+    "second shoots, first wins: foul when the opponent had only ball 1 left": 27,
+    "second shoots, first wins: ball 1 fell while locked": 23
+   }
+  },
+  "first policy trained for games vs straight hit": {
+   "games": 1024,
+   "wins_first": 623,
+   "wins_second": 401,
+   "draws": 0,
+   "win_rate_first": 0.6083984375,
+   "wins_of_the_breaker": 0.4921875,
+   "pocketing_first": 0.3934664246823956,
+   "pocketing_second": 0.3719077568134172,
+   "fouls_first": 0.19019963702359347,
+   "fouls_second": 0.23270440251572327,
+   "endings": {
+    "first shoots, first wins: ball 1 fell while unlocked": 356,
+    "first shoots, second wins: ball 1 fell while locked": 189,
+    "second shoots, first wins: ball 1 fell while locked": 182,
+    "second shoots, second wins: ball 1 fell while unlocked": 175,
+    "second shoots, first wins: foul when the opponent had only ball 1 left": 69,
+    "first shoots, second wins: foul when the opponent had only ball 1 left": 34,
+    "second shoots, first wins: foul with no opponent numbered ball left to remove": 16,
+    "first shoots, second wins: foul with no opponent numbered ball left to remove": 3
+   }
+  },
+  "first policy trained for games vs expert": {
+   "games": 1024,
+   "wins_first": 273,
+   "wins_second": 751,
+   "draws": 0,
+   "win_rate_first": 0.2666015625,
+   "wins_of_the_breaker": 0.5498046875,
+   "pocketing_first": 0.437112239142696,
+   "pocketing_second": 0.6072380952380952,
+   "fouls_first": 0.19289340101522842,
+   "fouls_second": 0.16266666666666665,
+   "endings": {
+    "second shoots, second wins: ball 1 fell while unlocked": 602,
+    "first shoots, first wins: ball 1 fell while unlocked": 191,
+    "first shoots, second wins: ball 1 fell while locked": 112,
+    "second shoots, first wins: foul when the opponent had only ball 1 left": 38,
+    "first shoots, second wins: foul when the opponent had only ball 1 left": 35,
+    "second shoots, first wins: ball 1 fell while locked": 24,
+    "second shoots, first wins: foul with no opponent numbered ball left to remove": 20,
+    "first shoots, second wins: foul with no opponent numbered ball left to remove": 2
+   }
+  }
+ },
+ "how_the_games_end": {
+  "expert vs straight hit": {
+   "games": 1024,
+   "wins_first": 880,
+   "wins_second": 144,
+   "draws": 0,
+   "win_rate_first": 0.859375,
+   "wins_of_the_breaker": 0.53125,
+   "pocketing_first": 0.5771180304127443,
+   "pocketing_second": 0.37894736842105264,
+   "fouls_first": 0.17089065894279507,
+   "fouls_second": 0.2458204334365325,
+   "endings": {
+    "first shoots, first wins: ball 1 fell while unlocked": 694,
+    "second shoots, first wins: ball 1 fell while locked": 138,
+    "second shoots, second wins: ball 1 fell while unlocked": 83,
+    "second shoots, first wins: foul when the opponent had only ball 1 left": 40,
+    "first shoots, second wins: foul with no opponent numbered ball left to remove": 27,
+    "first shoots, second wins: ball 1 fell while locked": 21,
+    "first shoots, second wins: foul when the opponent had only ball 1 left": 13,
+    "second shoots, first wins: foul with no opponent numbered ball left to remove": 8
+   }
+  },
+  "human reference vs straight hit": {
+   "games": 1024,
+   "wins_first": 611,
+   "wins_second": 413,
+   "draws": 0,
+   "win_rate_first": 0.5966796875,
+   "wins_of_the_breaker": 0.5078125,
+   "pocketing_first": 0.4441568047337278,
+   "pocketing_second": 0.3607390300230947,
+   "fouls_first": 0.26627218934911245,
+   "fouls_second": 0.22771362586605082,
+   "endings": {
+    "first shoots, first wins: ball 1 fell while unlocked": 360,
+    "first shoots, second wins: ball 1 fell while locked": 198,
+    "second shoots, first wins: ball 1 fell while locked": 170,
+    "second shoots, second wins: ball 1 fell while unlocked": 150,
+    "second shoots, first wins: foul when the opponent had only ball 1 left": 71,
+    "first shoots, second wins: foul when the opponent had only ball 1 left": 47,
+    "first shoots, second wins: foul with no opponent numbered ball left to remove": 18,
+    "second shoots, first wins: foul with no opponent numbered ball left to remove": 10
+   }
+  }
+ },
+ "other_tables": {
+  "123456789": {
+   "expert vs straight hit": {
+    "games": 1024,
+    "wins_first": 853,
+    "wins_second": 171,
+    "draws": 0,
+    "win_rate_first": 0.8330078125,
+    "wins_of_the_breaker": 0.53515625,
+    "pocketing_first": 0.5802919708029197,
+    "pocketing_second": 0.3986609860012173,
+    "fouls_first": 0.1708029197080292,
+    "fouls_second": 0.23797930614729154,
+    "endings": {
+     "first shoots, first wins: ball 1 fell while unlocked": 671,
+     "second shoots, first wins: ball 1 fell while locked": 139,
+     "second shoots, second wins: ball 1 fell while unlocked": 98,
+     "second shoots, first wins: foul when the opponent had only ball 1 left": 35,
+     "first shoots, second wins: foul with no opponent numbered ball left to remove": 27,
+     "first shoots, second wins: ball 1 fell while locked": 26,
+     "first shoots, second wins: foul when the opponent had only ball 1 left": 20,
+     "second shoots, first wins: foul with no opponent numbered ball left to remove": 8
+    }
+   },
+   "expert vs expert": {
+    "games": 1024,
+    "wins_first": 509,
+    "wins_second": 515,
+    "draws": 0,
+    "win_rate_first": 0.4970703125,
+    "wins_of_the_breaker": 0.6650390625,
+    "pocketing_first": 0.6126692456479691,
+    "pocketing_second": 0.6136585365853658,
+    "fouls_first": 0.17311411992263057,
+    "fouls_second": 0.16341463414634147,
+    "endings": {
+     "first shoots, first wins: ball 1 fell while unlocked": 460,
+     "second shoots, second wins: ball 1 fell while unlocked": 459,
+     "first shoots, second wins: foul when the opponent had only ball 1 left": 23,
+     "second shoots, first wins: foul when the opponent had only ball 1 left": 22,
+     "first shoots, second wins: foul with no opponent numbered ball left to remove": 18,
+     "first shoots, second wins: ball 1 fell while locked": 15,
+     "second shoots, first wins: foul with no opponent numbered ball left to remove": 14,
+     "second shoots, first wins: ball 1 fell while locked": 13
+    }
+   },
+   "straight hit vs straight hit": {
+    "games": 1024,
+    "wins_first": 506,
+    "wins_second": 518,
+    "draws": 0,
+    "win_rate_first": 0.494140625,
+    "wins_of_the_breaker": 0.5009765625,
+    "pocketing_first": 0.3470873786407767,
+    "pocketing_second": 0.34805725971370144,
+    "fouls_first": 0.2702265372168285,
+    "fouls_second": 0.26380368098159507,
+    "endings": {
+     "first shoots, first wins: ball 1 fell while unlocked": 258,
+     "second shoots, second wins: ball 1 fell while unlocked": 243,
+     "first shoots, second wins: ball 1 fell while locked": 196,
+     "second shoots, first wins: ball 1 fell while locked": 188,
+     "first shoots, second wins: foul when the opponent had only ball 1 left": 53,
+     "second shoots, first wins: foul when the opponent had only ball 1 left": 44,
+     "first shoots, second wins: foul with no opponent numbered ball left to remove": 26,
+     "second shoots, first wins: foul with no opponent numbered ball left to remove": 16
+    }
+   },
+   "straight hit vs expert": {
+    "games": 1024,
+    "wins_first": 163,
+    "wins_second": 861,
+    "draws": 0,
+    "win_rate_first": 0.1591796875,
+    "wins_of_the_breaker": 0.55078125,
+    "pocketing_first": 0.3931203931203931,
+    "pocketing_second": 0.576671511627907,
+    "fouls_first": 0.2524570024570025,
+    "fouls_second": 0.16061046511627908,
+    "endings": {
+     "second shoots, second wins: ball 1 fell while unlocked": 688,
+     "first shoots, second wins: ball 1 fell while locked": 135,
+     "first shoots, first wins: ball 1 fell while unlocked": 109,
+     "first shoots, second wins: foul when the opponent had only ball 1 left": 30,
+     "second shoots, first wins: foul with no opponent numbered ball left to remove": 26,
+     "second shoots, first wins: ball 1 fell while locked": 15,
+     "second shoots, first wins: foul when the opponent had only ball 1 left": 13,
+     "first shoots, second wins: foul with no opponent numbered ball left to remove": 8
+    }
+   },
+   "human reference vs straight hit": {
+    "games": 1024,
+    "wins_first": 623,
+    "wins_second": 401,
+    "draws": 0,
+    "win_rate_first": 0.6083984375,
+    "wins_of_the_breaker": 0.482421875,
+    "pocketing_first": 0.44691647150663544,
+    "pocketing_second": 0.36645962732919257,
+    "fouls_first": 0.26229508196721313,
+    "fouls_second": 0.23554706163401815,
+    "endings": {
+     "first shoots, first wins: ball 1 fell while unlocked": 355,
+     "second shoots, first wins: ball 1 fell while locked": 192,
+     "second shoots, second wins: ball 1 fell while unlocked": 173,
+     "first shoots, second wins: ball 1 fell while locked": 167,
+     "second shoots, first wins: foul when the opponent had only ball 1 left": 63,
+     "first shoots, second wins: foul when the opponent had only ball 1 left": 45,
+     "first shoots, second wins: foul with no opponent numbered ball left to remove": 16,
+     "second shoots, first wins: foul with no opponent numbered ball left to remove": 13
+    }
+   },
+   "human reference vs expert": {
+    "games": 1024,
+    "wins_first": 253,
+    "wins_second": 771,
+    "draws": 0,
+    "win_rate_first": 0.2470703125,
+    "wins_of_the_breaker": 0.5419921875,
+    "pocketing_first": 0.48483113909559244,
+    "pocketing_second": 0.6052852348993288,
+    "fouls_first": 0.2701774470520893,
+    "fouls_second": 0.1606543624161074,
+    "endings": {
+     "second shoots, second wins: ball 1 fell while unlocked": 563,
+     "first shoots, first wins: ball 1 fell while unlocked": 188,
+     "first shoots, second wins: ball 1 fell while locked": 158,
+     "first shoots, second wins: foul when the opponent had only ball 1 left": 42,
+     "second shoots, first wins: foul when the opponent had only ball 1 left": 35,
+     "second shoots, first wins: foul with no opponent numbered ball left to remove": 17,
+     "second shoots, first wins: ball 1 fell while locked": 13,
+     "first shoots, second wins: foul with no opponent numbered ball left to remove": 8
+    }
+   }
+  },
+  "424242424": {
+   "expert vs straight hit": {
+    "games": 1024,
+    "wins_first": 873,
+    "wins_second": 151,
+    "draws": 0,
+    "win_rate_first": 0.8525390625,
+    "wins_of_the_breaker": 0.5517578125,
+    "pocketing_first": 0.5686994856722998,
+    "pocketing_second": 0.3910681955340978,
+    "fouls_first": 0.17487141807494488,
+    "fouls_second": 0.23295111647555825,
+    "endings": {
+     "first shoots, first wins: ball 1 fell while unlocked": 678,
+     "second shoots, first wins: ball 1 fell while locked": 150,
+     "second shoots, second wins: ball 1 fell while unlocked": 88,
+     "second shoots, first wins: foul when the opponent had only ball 1 left": 39,
+     "first shoots, second wins: ball 1 fell while locked": 24,
+     "first shoots, second wins: foul with no opponent numbered ball left to remove": 22,
+     "first shoots, second wins: foul when the opponent had only ball 1 left": 17,
+     "second shoots, first wins: foul with no opponent numbered ball left to remove": 6
+    }
+   },
+   "expert vs expert": {
+    "games": 1024,
+    "wins_first": 509,
+    "wins_second": 515,
+    "draws": 0,
+    "win_rate_first": 0.4970703125,
+    "wins_of_the_breaker": 0.6826171875,
+    "pocketing_first": 0.6041257367387033,
+    "pocketing_second": 0.6138755980861244,
+    "fouls_first": 0.16601178781925344,
+    "fouls_second": 0.15550239234449761,
+    "endings": {
+     "second shoots, second wins: ball 1 fell while unlocked": 463,
+     "first shoots, first wins: ball 1 fell while unlocked": 458,
+     "first shoots, second wins: foul when the opponent had only ball 1 left": 23,
+     "second shoots, first wins: ball 1 fell while locked": 18,
+     "second shoots, first wins: foul when the opponent had only ball 1 left": 18,
+     "second shoots, first wins: foul with no opponent numbered ball left to remove": 15,
+     "first shoots, second wins: foul with no opponent numbered ball left to remove": 15,
+     "first shoots, second wins: ball 1 fell while locked": 14
+    }
+   },
+   "straight hit vs straight hit": {
+    "games": 1024,
+    "wins_first": 516,
+    "wins_second": 508,
+    "draws": 0,
+    "win_rate_first": 0.50390625,
+    "wins_of_the_breaker": 0.4931640625,
+    "pocketing_first": 0.34684333593141076,
+    "pocketing_second": 0.33489644392340756,
+    "fouls_first": 0.2735775526110678,
+    "fouls_second": 0.24775302852676828,
+    "endings": {
+     "second shoots, second wins: ball 1 fell while unlocked": 242,
+     "first shoots, first wins: ball 1 fell while unlocked": 232,
+     "second shoots, first wins: ball 1 fell while locked": 212,
+     "first shoots, second wins: ball 1 fell while locked": 179,
+     "first shoots, second wins: foul when the opponent had only ball 1 left": 66,
+     "second shoots, first wins: foul when the opponent had only ball 1 left": 59,
+     "first shoots, second wins: foul with no opponent numbered ball left to remove": 21,
+     "second shoots, first wins: foul with no opponent numbered ball left to remove": 13
+    }
+   },
+   "straight hit vs expert": {
+    "games": 1024,
+    "wins_first": 179,
+    "wins_second": 845,
+    "draws": 0,
+    "win_rate_first": 0.1748046875,
+    "wins_of_the_breaker": 0.5576171875,
+    "pocketing_first": 0.39111659469463295,
+    "pocketing_second": 0.5783744557329463,
+    "fouls_first": 0.24367674275138804,
+    "fouls_second": 0.1665457184325109,
+    "endings": {
+     "second shoots, second wins: ball 1 fell while unlocked": 675,
+     "first shoots, second wins: ball 1 fell while locked": 129,
+     "first shoots, first wins: ball 1 fell while unlocked": 113,
+     "first shoots, second wins: foul when the opponent had only ball 1 left": 39,
+     "second shoots, first wins: foul with no opponent numbered ball left to remove": 26,
+     "second shoots, first wins: ball 1 fell while locked": 24,
+     "second shoots, first wins: foul when the opponent had only ball 1 left": 16,
+     "first shoots, second wins: foul with no opponent numbered ball left to remove": 2
+    }
+   },
+   "human reference vs straight hit": {
+    "games": 1024,
+    "wins_first": 611,
+    "wins_second": 413,
+    "draws": 0,
+    "win_rate_first": 0.5966796875,
+    "wins_of_the_breaker": 0.4814453125,
+    "pocketing_first": 0.44653349001175086,
+    "pocketing_second": 0.36573628488931664,
+    "fouls_first": 0.27183705444575007,
+    "fouls_second": 0.22666025024061598,
+    "endings": {
+     "first shoots, first wins: ball 1 fell while unlocked": 355,
+     "first shoots, second wins: ball 1 fell while locked": 200,
+     "second shoots, first wins: ball 1 fell while locked": 181,
+     "second shoots, second wins: ball 1 fell while unlocked": 148,
+     "second shoots, first wins: foul when the opponent had only ball 1 left": 64,
+     "first shoots, second wins: foul when the opponent had only ball 1 left": 49,
+     "first shoots, second wins: foul with no opponent numbered ball left to remove": 16,
+     "second shoots, first wins: foul with no opponent numbered ball left to remove": 11
+    }
+   },
+   "human reference vs expert": {
+    "games": 1024,
+    "wins_first": 289,
+    "wins_second": 735,
+    "draws": 0,
+    "win_rate_first": 0.2822265625,
+    "wins_of_the_breaker": 0.5771484375,
+    "pocketing_first": 0.4905768132495717,
+    "pocketing_second": 0.602928870292887,
+    "fouls_first": 0.2655625356938892,
+    "fouls_second": 0.16652719665271967,
+    "endings": {
+     "second shoots, second wins: ball 1 fell while unlocked": 548,
+     "first shoots, first wins: ball 1 fell while unlocked": 198,
+     "first shoots, second wins: ball 1 fell while locked": 127,
+     "first shoots, second wins: foul when the opponent had only ball 1 left": 51,
+     "second shoots, first wins: foul when the opponent had only ball 1 left": 41,
+     "second shoots, first wins: foul with no opponent numbered ball left to remove": 28,
+     "second shoots, first wins: ball 1 fell while locked": 22,
+     "first shoots, second wins: foul with no opponent numbered ball left to remove": 9
+    }
+   }
+  }
+ }
+}

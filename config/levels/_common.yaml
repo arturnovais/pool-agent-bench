@@ -1,0 +1,6 @@
+# Shared by every level: one player, scattered table, optimized engine, batched.
+base: [experiments/default]
+engine: {kind: optimized}
+execution: {batch_size: 256}
+balls: {initial_layout: scattered, cue_replacement: anywhere}
+extractor: {single_player: true, max_shots_per_episode: 30, reward: match}

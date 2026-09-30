@@ -1,0 +1,5 @@
+match:
+  shuffle_rack: true                       # shuffle ball numbers in the rack every match
+  open_table_fouls: true                   # scratching or missing is a foul from the break
+  foul_removes_lowest_opponent_ball: true  # a foul removes the opponent's lowest numbered ball
+  player_names: ["Player 1", "Player 2"]

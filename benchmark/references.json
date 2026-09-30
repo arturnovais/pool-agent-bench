@@ -1,0 +1,57 @@
+{
+  "N1": {
+    "constant": 0.1884389816956091,
+    "constant_std": 0.004221152418437718,
+    "constant_params": {
+      "angle": -0.8726646259971647,
+      "intensity": 1.0
+    },
+    "expert": 0.992250546471037,
+    "expert_std": 0.0015700982558705175,
+    "expert_power": 1.0
+  },
+  "N2": {
+    "constant": 0.204623411185177,
+    "constant_std": 0.002558665885815132,
+    "constant_params": {
+      "angle": -0.17453292519943275,
+      "intensity": 1.0
+    },
+    "expert": 0.9645805524896285,
+    "expert_std": 0.0028154374226545898,
+    "expert_power": 1.0
+  },
+  "N3": {
+    "constant": 0.1482756033594533,
+    "constant_std": 0.004025236276014838,
+    "constant_params": {
+      "angle": 2.9670597283903604,
+      "intensity": 1.0
+    },
+    "expert": 0.9296216349229537,
+    "expert_std": 0.0021502411430490117,
+    "expert_power": 1.0
+  },
+  "N4": {
+    "constant": 0.20485903199990566,
+    "constant_std": 0.0009557781578113605,
+    "constant_params": {
+      "angle": 0.34906585039886595,
+      "intensity": 1.0
+    },
+    "expert": 0.8439806219843872,
+    "expert_std": 0.004397363346599381,
+    "expert_power": 1.0
+  },
+  "N5": {
+    "constant": 0.20778622400643373,
+    "constant_std": 0.0025556366862407387,
+    "constant_params": {
+      "angle": -2.792526803190927,
+      "intensity": 1.0
+    },
+    "expert": 0.6218251504502753,
+    "expert_std": 0.007406032994022286,
+    "expert_power": 0.8
+  }
+}

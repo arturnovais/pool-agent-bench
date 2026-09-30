@@ -1,0 +1,15 @@
+# The Gymnasium environment.
+extractor:
+  reward: zero   # zero | match | travel | path/to/file.py defining `reward(transition)`
+
+  record_directory: ""   # write shots as replay files here; empty disables
+  record_table: 0
+  record_every: 1
+
+  max_shots_per_episode: 200   # episode cap; reaching it sets `truncated`
+
+  # Weights of the `match` reward.
+  reward_pot: 1.0
+  reward_foul: -1.0
+  reward_win: 10.0
+  reward_loss: -10.0

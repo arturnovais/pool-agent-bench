@@ -1,0 +1,13 @@
+# Balls. The number of balls is not set directly: `per_group` numbered balls per player,
+# plus ball 1 and the cue ball (eight-ball rules), or `per_group` + `opponent` (practice rules).
+balls:
+  per_group: 7
+  radius: 0.028575   # m
+  mass: 0.170        # kg
+  restitution: 0.95  # ball-ball
+
+  initial_layout: rack   # rack | scattered
+
+  cue_x_fraction: 0.20        # cue-ball spot, as a fraction of table length
+  rack_apex_x_fraction: 0.65  # rack apex, as a fraction of table length
+  ball_one_margin: 1.5        # ball 1 distance from the rack, in radii
